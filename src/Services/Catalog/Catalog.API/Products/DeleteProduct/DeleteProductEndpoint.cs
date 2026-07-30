@@ -16,7 +16,7 @@ namespace Catalog.API.Products.DeleteProduct
                 return Results.Ok(response);
             })
              .WithName("DeleteProduct")
-             .Produces<CreateProductResponse>(StatusCodes.Status201Created)
+             .Produces<DeleteProductResponse>(StatusCodes.Status201Created)
              .ProducesProblem(StatusCodes.Status400BadRequest)
              .WithSummary("Delete Product")
              .WithDescription("Delete Product");

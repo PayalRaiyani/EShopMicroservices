@@ -16,7 +16,7 @@ namespace Catalog.API.Products.GetProductByCategory
                 return Results.Ok(response);
             })
              .WithName("GetProductByCategory")
-             .Produces<CreateProductResponse>(StatusCodes.Status201Created)
+             .Produces<GetProductByCategoryResponse>(StatusCodes.Status201Created)
              .ProducesProblem(StatusCodes.Status400BadRequest)
              .WithSummary("Get Product by Category")
              .WithDescription("Get Product by Category");
